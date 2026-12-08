@@ -142,8 +142,11 @@ them puts a dsh package in the profile.
   [dsh-meter#38](https://github.com/dshworks/dsh-meter/pull/38), each counted
   a real headless `deepseek-flash` call: 1 request, 15,926 input tokens.
   Neither counts the extra search request above: dsh writes that request to
-  the Session log but not what it used. 0.5.6 also still counts each search as
-  up to five billed searches, which DeepSeek stopped charging on 2026-11-18.
+  the Session log but not what it used. Both builds also counted each search
+  after 2026-11-18 as up to five billed searches. dsh-meter's main branch
+  counts those free since
+  [dsh-meter#42](https://github.com/dshworks/dsh-meter/pull/42) (2026-12-08),
+  which also carries 2027's Chinese public holidays; it is not published yet.
 - dsh-ego-browser 0.1.4 and dsh-crew 0.2.4 answer on their web routes.
 
 ## What this cannot see

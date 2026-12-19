@@ -56,7 +56,10 @@ range ends before the next minor. By how the refusing range is written:
 - 144 stop below 0.3.0 some other way, most at `<0.2.3-0`.
 
 All five of our published plugins are among the 1,751. The newest line each of
-their ranges names is `^0.2.0-rc.1`, in `engines.dsh` or in the dsh peers.
+their ranges names is `^0.2.0-rc.1`, in `engines.dsh` or in the dsh peers. Each
+was run on rc.4 and widened on main (dsh-watch 0.2.4, which also needed a code
+fix, dsh-meter 0.5.6, dsh-crew 0.2.5, dsh-ego-browser 0.1.5, dsh-solidworks
+0.2.2); until those versions reach npm, the published ones stay refused.
 
 On the 13,506 manifests of the 2026-12-08 census, the same check gives the 1,586
 refusals by rc.5 counted then and 3,817 by rc.4: 2,255 lost and 24 gained. The
@@ -176,8 +179,9 @@ Other changes:
   off in a profile, set `ui-cua.enabled: false`
   ([guide](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.3.0-rc.4/docs/upgrade-guide/v0.3.0-rc.2/cua-default-enabled/guide.md)).
 - `apply_patch` is offered beside `edit` by default.
-- The model behind `deepseek-flash` changed on 2026-12-14 as well. See
-  [our note on V4.1-Flash-1214](/notes/flash-1214-and-the-bare-hello).
+- The model behind `deepseek-flash` changed on 2026-12-14 as well: it now
+  serves DeepSeek-V4.1-Flash-1214, at the same price
+  ([release note](https://api-docs.deepseek.com/news/news261214/)).
 
 ## What this cannot see
 

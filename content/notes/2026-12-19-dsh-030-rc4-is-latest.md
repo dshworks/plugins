@@ -64,8 +64,11 @@ newer manifests fare better, and 811 of them already name a 0.3.0 release.
 
 We ran six packages through the real `dsh plugin add` of both versions: four
 of the 1,751 (a pin, a list, a `<0.3.0-0` bound, a caret) and two of the 811.
-All twelve verdicts matched the census. Every package, its rule and its range
-are in [/_data/notes/dsh-030-rc4-latest.json](/_data/notes/dsh-030-rc4-latest.json).
+All twelve verdicts matched the census. The five of the 1,751 with the most npm
+downloads from 2026-11-19 to 2026-12-18 had between 20,403 and 644,467 each,
+and the 1,751 together had 3,364,584. Every package, its rule, its range and
+its downloads are in
+[/_data/notes/dsh-030-rc4-latest.json](/_data/notes/dsh-030-rc4-latest.json).
 
 ## What to change in your plugin
 
@@ -78,8 +81,10 @@ are in [/_data/notes/dsh-030-rc4-latest.json](/_data/notes/dsh-030-rc4-latest.js
 
 dsh's own check admits that range on 0.2.2-rc.5, 0.3.0-rc.4 and 0.3.0, and
 refuses 0.4.0-rc.1. A bound written `<0.3.0`, without the `-0`, still admits
-0.3.0-rc.4, because dsh counts prereleases. It will refuse 0.3.0 itself. When a
-range fails, dsh names it:
+0.3.0-rc.4, because dsh counts prereleases. It will refuse 0.3.0 itself. Name
+the rc you tested with a caret, not alone: of the packages rc.4 refuses, 58 list
+an earlier 0.3.0 rc as an exact version and 3 more stop at one. When a range
+fails, dsh names it:
 
 ```
 dsh: installation rejected: Plugin <name>@<version> is incompatible with dsh 0.3.0-rc.4: requirements {"engines.dsh":"0.2.2-rc.5"}.
@@ -182,6 +187,7 @@ Other changes:
   runs.
 - 79 tarballs unpack to more than 64 MiB or would not unpack, so the scan skipped
   them.
+- Downloads are npm's counts, which include mirrors and CI.
 - The upgrade guides are DeepSeek's account of the change. We checked the
   install check, the web server default, the package list and the `ctx` names
   against the code, and the rest against the guides.

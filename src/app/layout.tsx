@@ -41,6 +41,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     <html lang="en">
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+        {/* Here and not in `metadata.alternates`: every page sets its own
+            alternates for its canonical, and that replaces the layout's. */}
+        <link rel="alternate" type="application/rss+xml" title="dsh.works notes" href="/notes/feed.xml" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link

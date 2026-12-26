@@ -1,6 +1,19 @@
 {
  "measured": "2026-12-14",
- "rechecked": "2026-12-19T17:41Z (build fingerprint and greedy reply only)",
+ "rechecked": "2026-12-26T06:08Z",
+ "rerun20261226": {
+  "systemFingerprint": "unchanged, on all four model names",
+  "rule": "answer only: \"How can\" followed by anything but a pronoun, or Chinese characters in the answer; no dictionary, no hand reading",
+  "thinkingOnDefault": {"runs": 60, "brokenInAnswer": 26, "sameRuleOnTheRunsOf20261214": 28},
+  "thinkingOffTemperature0": {"runs": 10, "broken": 10},
+  "about200TokensOfContextThinkingOn": {"runs": 20, "broken": 0}
+ },
+ "seenByOthers": {
+  "flash1017": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/discussions/33",
+  "weightsTrace": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/discussions/26",
+  "hosted1017vs1214": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/discussions/27",
+  "startTokenTest": "https://github.com/vllm-project/vllm/issues/70767"
+ },
  "endpoint": "https://api.deepseek.com/v1/chat/completions",
  "model": "deepseek-flash (DeepSeek-V4.1-Flash-1214; GET /models badge 1214)",
  "systemFingerprint": "73542ed2c8053d571c85d712aa4ac397",

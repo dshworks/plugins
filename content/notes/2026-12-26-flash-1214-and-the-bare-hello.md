@@ -1,6 +1,6 @@
 ---
 title: deepseek-flash now serves V4.1-Flash-1214, and a bare "hello" breaks it
-summary: Since 2026-12-14 every Flash model name on DeepSeek's API runs DeepSeek-V4.1-Flash-1214, at the same price. In our runs it corrupts short replies when a chat holds almost no context. A bare "hello" came back broken 34 times in 60. About 200 tokens of system prompt cleared it in every run we made. dsh's own calls carry far more context than that. A plugin or app that sends the model a one-line prompt does not.
+summary: Since 2026-12-14 every Flash model name on DeepSeek's API runs DeepSeek-V4.1-Flash-1214, at the same price. In our runs it corrupts short replies when a chat holds almost no context. A bare "hello" came back broken 34 times in 60 on 2026-12-14, and it still breaks on 2026-12-26. About 200 tokens of system prompt cleared it in every run we made. dsh's own calls carry far more context than that. A plugin or app that sends the model a one-line prompt does not.
 ---
 
 DeepSeek [released V4.1-Flash-1214](https://api-docs.deepseek.com/news/news261214/)
@@ -42,11 +42,14 @@ Hello! How canimport can I help you today?
 The odds at that step are already wrong before sampling. With thinking off,
 `logprobs` had no " I" in the top five after "Hello! How can" in any of 56
 runs; the top token was a newline at 0.12. The same thing happens on the raw
-completions endpoint with plain text, so no request setting avoids it. On 2026-12-19 at 17:41 UTC the
-four model names still returned the same `system_fingerprint`
-(`73542ed2c8053d571c85d712aa4ac397`) and the same broken greedy reply. The
-pinned name `deepseek-flash-1017` is refused, so no model name avoids this
-build.
+completions endpoint with plain text, so no request setting avoids it.
+
+We ran it again on 2026-12-26 at 06:08 UTC. The four model names still return
+the same `system_fingerprint` (`73542ed2c8053d571c85d712aa4ac397`) and the same
+broken greedy reply. By one simple rule, a wrong word after "How can" or Chinese
+inside the English answer, 26 of 60 answers broke; the same rule counts 28 of 60
+in the runs of 2026-12-14. The pinned name `deepseek-flash-1017` is refused, so
+no model name avoids this build.
 
 ## What stops it
 
@@ -67,6 +70,25 @@ app, give it a system prompt of at least about 200 tokens, as in our clean
 runs. A one-line system prompt is not enough. Every count is in
 [/_data/notes/flash-1214-bare-hello.json](/_data/notes/flash-1214-bare-hello.json).
 
+## Others found it first
+
+This is a known problem of the released weights, not only of the API:
+
+- A user [reported it for Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/discussions/33)
+  on 2026-10-23: short greetings with a system prompt, thinking off.
+- On 1214 it [no longer needs a system prompt, and it hits more than
+  greetings](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/discussions/27).
+  Asked to count from 1 to 20, a hosted 1214 broke 21 of 25 replies and a hosted
+  1017 broke none.
+- A [trace on the open weights](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/discussions/26)
+  shows the same broken odds. A [follow-up test](https://github.com/vllm-project/vllm/issues/70767)
+  ties them to the token that starts every chat: replies went wrong only within
+  128 tokens of it, and replacing that token brought " I" back to 100%.
+
+That limit fits our runs, where about 200 tokens were enough. We did not repeat
+the tests on the weights. When we read the three Hugging Face threads on
+2026-12-26, nobody from DeepSeek had replied in them.
+
 ## Where dsh stands
 
 dsh's agent calls carry long system prompts: one headless call we counted sent
@@ -78,12 +100,12 @@ that, and neither is a quick `curl` test of the API.
 
 ## What this cannot see
 
-- The counts are from 2026-12-14, on one build. We re-checked the build on
-  2026-12-19, not the rates.
+- The counts are from 2026-12-14 unless a line says otherwise, all on one build.
+  On 2026-12-26 we repeated three of the tests: "hello" with thinking on, "hello"
+  at temperature 0 (10 of 10 broke) and 200 tokens of context (0 of 20).
 - Our detector misses a broken reply that swaps in a real word, so every count
   is a floor. We read the flagged replies by hand.
 - 190 clean runs put the rate with enough context below about 1.6%, at 95%
   confidence. They test "hello", not every short prompt.
-- We do not know the cause. The odds point at the model and not the API. Only
-  DeepSeek can say whether it is the training, the weight files or the serving
-  kernels.
+- The tests on the weights are other people's work. They point at the model and
+  not at the API. Only DeepSeek can say what in the training caused it.

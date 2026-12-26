@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Notes",
   description:
     "Dated notes on what changed under the dsh plugin ecosystem: releases, prices, and the censuses this site publishes.",
-  alternates: { canonical: "/notes", types: { "application/rss+xml": "/notes/feed.xml" } },
+  alternates: { canonical: "/notes" },
 };
 
 // Newest first, one row each: the date, the title, the summary. A note is a

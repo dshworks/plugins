@@ -1,0 +1,6229 @@
+{
+ "measured": "2026-12-22",
+ "dsh": "0.3.0-rc.4",
+ "api": {
+  "endpoint": "https://api.deepseek.com/v1/chat/completions",
+  "maxTokens": 4000,
+  "fingerprints": [
+   "deepseek-flash 73542ed2c8053d571c85d712aa4ac397",
+   "deepseek-v4-pro d400d062347a13495558bb956f2a0a0c"
+  ],
+  "tools": [
+   "read",
+   "grep",
+   "edit"
+  ],
+  "rows": [
+   {
+    "model": "deepseek-flash",
+    "task": "three-reads",
+    "thinking": true,
+    "replies": 20,
+    "moreThanOneCall": 20,
+    "twoEditsToOneFile": 0,
+    "callsPerReply": {
+     "3": 20
+    }
+   },
+   {
+    "model": "deepseek-flash",
+    "task": "three-reads",
+    "thinking": false,
+    "replies": 20,
+    "moreThanOneCall": 20,
+    "twoEditsToOneFile": 0,
+    "callsPerReply": {
+     "3": 20
+    }
+   },
+   {
+    "model": "deepseek-flash",
+    "task": "three-edits",
+    "thinking": true,
+    "replies": 20,
+    "moreThanOneCall": 20,
+    "twoEditsToOneFile": 0,
+    "callsPerReply": {
+     "3": 20
+    }
+   },
+   {
+    "model": "deepseek-flash",
+    "task": "three-edits",
+    "thinking": false,
+    "replies": 20,
+    "moreThanOneCall": 20,
+    "twoEditsToOneFile": 0,
+    "callsPerReply": {
+     "3": 20
+    }
+   },
+   {
+    "model": "deepseek-flash",
+    "task": "same-file-edits",
+    "thinking": true,
+    "replies": 20,
+    "moreThanOneCall": 5,
+    "twoEditsToOneFile": 5,
+    "callsPerReply": {
+     "1": 15,
+     "2": 5
+    }
+   },
+   {
+    "model": "deepseek-flash",
+    "task": "same-file-edits",
+    "thinking": false,
+    "replies": 20,
+    "moreThanOneCall": 18,
+    "twoEditsToOneFile": 18,
+    "callsPerReply": {
+     "1": 2,
+     "2": 18
+    }
+   },
+   {
+    "model": "deepseek-v4-pro",
+    "task": "three-reads",
+    "thinking": true,
+    "replies": 20,
+    "moreThanOneCall": 20,
+    "twoEditsToOneFile": 0,
+    "callsPerReply": {
+     "3": 20
+    }
+   },
+   {
+    "model": "deepseek-v4-pro",
+    "task": "three-reads",
+    "thinking": false,
+    "replies": 20,
+    "moreThanOneCall": 20,
+    "twoEditsToOneFile": 0,
+    "callsPerReply": {
+     "3": 20
+    }
+   },
+   {
+    "model": "deepseek-v4-pro",
+    "task": "three-edits",
+    "thinking": true,
+    "replies": 20,
+    "moreThanOneCall": 20,
+    "twoEditsToOneFile": 0,
+    "callsPerReply": {
+     "3": 20
+    }
+   },
+   {
+    "model": "deepseek-v4-pro",
+    "task": "three-edits",
+    "thinking": false,
+    "replies": 20,
+    "moreThanOneCall": 20,
+    "twoEditsToOneFile": 0,
+    "callsPerReply": {
+     "3": 20
+    }
+   },
+   {
+    "model": "deepseek-v4-pro",
+    "task": "same-file-edits",
+    "thinking": true,
+    "replies": 20,
+    "moreThanOneCall": 14,
+    "twoEditsToOneFile": 14,
+    "callsPerReply": {
+     "1": 6,
+     "2": 14
+    }
+   },
+   {
+    "model": "deepseek-v4-pro",
+    "task": "same-file-edits",
+    "thinking": false,
+    "replies": 20,
+    "moreThanOneCall": 20,
+    "twoEditsToOneFile": 20,
+    "callsPerReply": {
+     "2": 20
+    }
+   }
+  ]
+ },
+ "dshSessions": {
+  "command": "dsh --profile headless --json",
+  "model": "deepseek-flash",
+  "toolSeconds": 2,
+  "lookup_plain": "no isConcurrencySafe",
+  "lookup_shared": "isConcurrencySafe: () => true",
+  "unflagged": [
+   {
+    "tool": "lookup_plain",
+    "id": "1",
+    "start": 0.0,
+    "end": 2.0
+   },
+   {
+    "tool": "lookup_plain",
+    "id": "2",
+    "start": 2.01,
+    "end": 4.02
+   },
+   {
+    "tool": "lookup_plain",
+    "id": "3",
+    "start": 4.02,
+    "end": 6.02
+   }
+  ],
+  "flagged": [
+   {
+    "tool": "lookup_shared",
+    "id": "1",
+    "start": 0.0,
+    "end": 2.0
+   },
+   {
+    "tool": "lookup_shared",
+    "id": "2",
+    "start": 0.0,
+    "end": 2.02
+   },
+   {
+    "tool": "lookup_shared",
+    "id": "3",
+    "start": 0.0,
+    "end": 2.02
+   }
+  ],
+  "mixed": [
+   {
+    "tool": "lookup_shared",
+    "id": "1",
+    "start": 0.0,
+    "end": 2.0
+   },
+   {
+    "tool": "lookup_plain",
+    "id": "2",
+    "start": 2.02,
+    "end": 4.02
+   },
+   {
+    "tool": "lookup_shared",
+    "id": "3",
+    "start": 4.04,
+    "end": 6.04
+   },
+   {
+    "tool": "lookup_shared",
+    "id": "4",
+    "start": 4.04,
+    "end": 6.04
+   }
+  ]
+ },
+ "sample": {
+  "seed": 20261222,
+  "npmNames": 18447,
+  "drawn": 1000,
+  "read": 992,
+  "registerTools": 372,
+  "setTheFlag": 90,
+  "packages": [
+   {
+    "npm": "dsh-tm-guard",
+    "v": "0.2.10",
+    "tool": 14,
+    "sets": false
+   },
+   {
+    "npm": "dsh-balance-monitor",
+    "v": "1.0.7",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "@michengai/dsh-codex-pet",
+    "v": "1.1.9",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-voice-scribe",
+    "v": "0.5.6",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-code-qa",
+    "v": "1.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-strip-sandbox-permissions",
+    "v": "0.4.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-weave",
+    "v": "0.1.0-rc.20",
+    "tool": 6,
+    "sets": false
+   },
+   {
+    "npm": "easyslides",
+    "v": "1.2.3",
+    "skip": "tarball"
+   },
+   {
+    "npm": "@zink-ning-lkr/dsh-chat-width",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-focus",
+    "v": "1.1.1",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@moonsand/dsh-ui-optimize",
+    "v": "0.12.13",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-a2a-server",
+    "v": "0.6.1",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "dsh-model-meta-fill",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dock-base",
+    "v": "0.2.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-subs",
+    "v": "0.1.12",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-cooper-memory",
+    "v": "0.7.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@miorin/dsh-resonance",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@flyer103/dsh-effort-lab",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-relay",
+    "v": "0.5.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@necokeine/dsh-calendar",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-conversation-search",
+    "v": "0.5.12",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-alt-enter-newline",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@sixzjd/dsh-workbuddy-connect",
+    "v": "0.3.19",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "auto-goal-resume",
+    "v": "1.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-stitch-mcp",
+    "v": "0.6.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-localllmtranslate",
+    "v": "0.1.4",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-fish-pay-counter",
+    "v": "1.5.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@panando/dsh-pua",
+    "v": "0.2.1",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "@konata9/dsh-terminal-toggle",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@deepwhale-cn/dsh-industry-hr",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@ai4rpg/dsh-stage-switch",
+    "v": "0.3.0",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "@ds-hu/dsh-better-voice-input",
+    "v": "0.4.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@asun-labs/dsh-plugin-computer-user",
+    "v": "0.1.0",
+    "tool": 13,
+    "sets": true
+   },
+   {
+    "npm": "dsh-tui-workspace-sidebar",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@quill507/dsh-auto-approval-llm",
+    "v": "0.0.43",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@sole373/dsh-token-usage",
+    "v": "1.7.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@liuhange/dsh-prompt-cache-guard",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "screenshotpro",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-user-memory",
+    "v": "0.9.1",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-snowluma-control",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-rea-gp",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-context-presets",
+    "v": "0.7.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-development",
+    "v": "0.1.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-build-servers",
+    "v": "1.0.1",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-qqmusic-plugin",
+    "v": "0.1.3",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "moqi-tui",
+    "v": "0.5.2",
+    "tool": 6,
+    "sets": true
+   },
+   {
+    "npm": "@fangqian616/dsh-consensus-pipeline",
+    "v": "0.2.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@jojonadam/dsh-mriter",
+    "v": "0.3.15",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "@devos-dsh/dsh-session-clean-ru",
+    "v": "1.6.7",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-access-phone-remote",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@bokutake/dsh-connect-qoder",
+    "v": "1.29.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@gluztm/dsh-guard",
+    "v": "2.8.0",
+    "tool": 18,
+    "sets": false
+   },
+   {
+    "npm": "dsh-verify-layer",
+    "v": "0.2.0",
+    "tool": 5,
+    "sets": true
+   },
+   {
+    "npm": "dsh-tui-rewrite",
+    "v": "0.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-isolation-box",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-autoconfig",
+    "v": "1.0.0",
+    "tool": 24,
+    "sets": false
+   },
+   {
+    "npm": "dsh-web-search-gateway",
+    "v": "1.3.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-starter-packs",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-sketch",
+    "v": "1.4.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@oversk7/pi-web-dsh-style",
+    "v": "1.4.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@megen-lebar/dsh-archive-panel",
+    "v": "0.3.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@dshworks/dsh-crew",
+    "v": "0.2.4",
+    "tool": 10,
+    "sets": false
+   },
+   {
+    "npm": "dsh-trivium",
+    "v": "0.9.8",
+    "tool": 5,
+    "sets": true
+   },
+   {
+    "npm": "@cubeai/dsh-feishu-channels",
+    "v": "0.2.7",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tishi",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@aaayeaaa-p1ws/dsh-plugin-auto-update",
+    "v": "1.2.0",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-session-delete",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-sidebar-enhancement",
+    "v": "1.4.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-session-fleet",
+    "v": "0.11.0",
+    "tool": 10,
+    "sets": false
+   },
+   {
+    "npm": "@xunz03/dsh-connections",
+    "v": "0.1.12",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@jhp830901/dsh-ocr-review",
+    "v": "0.1.0",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-plugin-agentmcp",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-hotkeys",
+    "v": "1.9.7",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-linux-computer-use",
+    "v": "0.8.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@miorin/dsh-sidebar-shortcut-swap",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-balance-simple",
+    "v": "1.0.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@bizagent/dsh-plugin",
+    "v": "1.0.1",
+    "tool": 118,
+    "sets": true
+   },
+   {
+    "npm": "dsh-radar-board",
+    "v": "0.5.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@melorise/dsh-x-core-standalone",
+    "v": "0.1.2600",
+    "skip": "tarball"
+   },
+   {
+    "npm": "dsh-auto-handoff",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-cache-guard",
+    "v": "0.2.0",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-chat-modes",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@apherchin/dsh-session-rewind",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-long-novel-workbench",
+    "v": "0.7.2",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@wobuxcm/dsh-win-tools",
+    "v": "0.3.1",
+    "tool": 21,
+    "sets": false
+   },
+   {
+    "npm": "dsh-game-moyutang",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-chaoxing-assistant",
+    "v": "3.0.0-rc.11",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-turn-toast",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ark-agent-plan",
+    "v": "1.1.18",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "@weibaohui/dsh-fireworks",
+    "v": "0.1.9",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-credit-expiry",
+    "v": "0.20.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-chat-exporter",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-opencode2api",
+    "v": "1.4.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mimo-plan",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@mdalboni/dsh-mobile",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-dlp",
+    "v": "0.10.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-model-controller",
+    "v": "0.1.0-rc.1",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-game-market",
+    "v": "1.5.7",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-speech-plugin",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-share-html",
+    "v": "0.7.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-pet-extras",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-desktop-pet-codex",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-gemini-quota",
+    "v": "0.3.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-vision-handoff",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-figmark",
+    "v": "1.2.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@kongxiangyiren/dsh-notifier",
+    "v": "0.0.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-reload-restart",
+    "v": "1.17.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-run-button",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-llm-discovery",
+    "v": "0.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-powang",
+    "v": "0.2.11",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-deskpilot",
+    "v": "1.0.2",
+    "tool": 8,
+    "sets": false
+   },
+   {
+    "npm": "dsh-novel-persona",
+    "v": "0.2.4",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@tianbuyu-wwx/dsh-hermes-link",
+    "v": "0.6.11",
+    "tool": 30,
+    "sets": false
+   },
+   {
+    "npm": "dsh-gesture-control",
+    "v": "0.1.9",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@leonhardthust/dsh-notifier",
+    "v": "0.16.0",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "@lsdt45-dal/dsh-workspace-plus",
+    "v": "1.4.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-llmasking",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@kennielearngames/dsh-arcade",
+    "v": "0.4.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-remote-access",
+    "v": "0.4.11",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@hui-xu-ai/dsh-wensu",
+    "v": "0.20.6",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@kenz1117/dsh-engram",
+    "v": "0.13.21",
+    "tool": 24,
+    "sets": false
+   },
+   {
+    "npm": "@zmainer/dsh-wx-bridge",
+    "v": "1.1.10",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-chatglm-link",
+    "v": "1.0.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-keeper",
+    "v": "1.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-desktop-tools",
+    "v": "0.5.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-automation-center",
+    "v": "0.1.0-alpha.8",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "dsh-bored",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-memory-porter",
+    "v": "0.1.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-toolbox",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-codemap",
+    "v": "0.1.1",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-xiaoyuzhou",
+    "v": "0.2.4",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@xia-sc/dsh-workspace-integrity",
+    "v": "0.5.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-permission-auto-default",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-round-table",
+    "v": "1.0.0",
+    "tool": 22,
+    "sets": false
+   },
+   {
+    "npm": "wishful-pm",
+    "v": "1.0.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@zacardfang/dsh-ecom-suite",
+    "v": "0.3.5",
+    "tool": 14,
+    "sets": false
+   },
+   {
+    "npm": "dsh-endpoint",
+    "v": "1.3.8",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-fish-dream",
+    "v": "0.1.0",
+    "tool": 6,
+    "sets": false
+   },
+   {
+    "npm": "@maci0/dsh-paseo-server",
+    "v": "0.19.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-calendar-pro",
+    "v": "0.3.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-privmask",
+    "v": "0.2.52",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "cn-api",
+    "v": "0.3.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@jayyuen66/dsh-ocr-review",
+    "v": "0.2.1",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-market-next",
+    "v": "0.2.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-llm-autorouter",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@weibaohui/dsh-smart-title",
+    "v": "0.1.9",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@gitsang/dsh-gateway",
+    "v": "0.5.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@realoiyo/dsh-web-gate",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-audit",
+    "v": "0.5.2",
+    "tool": 10,
+    "sets": false
+   },
+   {
+    "npm": "dsh-open-design-preset",
+    "v": "1.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tavily-cxykyw",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-branchdock",
+    "v": "0.4.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@adamcjm/dsh-genui-bugfix",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-backup-migrator",
+    "v": "0.4.4",
+    "tool": 6,
+    "sets": false
+   },
+   {
+    "npm": "@liangdacheng/dsh-vision-bridge",
+    "v": "0.2.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "kimi-plugin-cc",
+    "v": "3.1.9",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@ag-dsh/dsh-gen-commit-msg-zh",
+    "v": "1.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-sound-pack-loader",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tide-gauge",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-impl-gate",
+    "v": "0.4.47",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@sfunction/dsh-screenshot",
+    "v": "0.0.0-stage",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "bianim-skills",
+    "v": "0.3.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "auto-review-redact",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-emoji-wallet",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-promptimizer",
+    "v": "0.1.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-shared-kb",
+    "v": "1.0.1",
+    "tool": 13,
+    "sets": true
+   },
+   {
+    "npm": "dsh-plugin-packs",
+    "v": "0.3.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-delete-cascade",
+    "v": "1.2.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@argszero/cordis-plugin-workspace-membership-doctor",
+    "v": "0.1.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-autoupdater",
+    "v": "1.5.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-knowledge-base-local",
+    "v": "1.2.6",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "@jgeeee/dsh-task-complete-notifier",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@deepwhale-cn/dsh-session-search",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-hackatime",
+    "v": "0.5.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ontology-builder",
+    "v": "0.5.3",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-edge-office",
+    "v": "0.1.1",
+    "skip": "tarball"
+   },
+   {
+    "npm": "dsh-thesis-editor",
+    "v": "0.2.8",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ollama-usage",
+    "v": "0.1.17",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-task-suite",
+    "v": "1.12.0",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "@uachar/dsh-vision-plugin",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-whale-glance",
+    "v": "1.0.8",
+    "tool": 5,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-api-quota",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-skill-cards",
+    "v": "1.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-subscriptions-lite",
+    "v": "0.5.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-local-backup",
+    "v": "0.4.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@jacksun1994/dsh-skill-switcher",
+    "v": "0.10.3",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-fish-buddy",
+    "v": "0.9.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-lit-search",
+    "v": "0.2.2",
+    "tool": 8,
+    "sets": false
+   },
+   {
+    "npm": "dsh-liangheng",
+    "v": "0.2.6",
+    "tool": 3,
+    "sets": true
+   },
+   {
+    "npm": "@xianminglf/plugin-manager",
+    "v": "0.3.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-herta-balance-card",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-shuyun",
+    "v": "0.3.7",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-cicd",
+    "v": "0.5.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-remote-web-gateway",
+    "v": "0.2.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-markdown-notes",
+    "v": "0.1.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-100x",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@louisremi/dsh-always-on",
+    "v": "0.9.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-prompt-system",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-price-window",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tab-workspace",
+    "v": "0.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-subor-startup",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-error-atlas",
+    "v": "0.11.26",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugmart",
+    "v": "1.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-quote-archive",
+    "v": "0.24.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-life-workbench",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-web-remote-frp",
+    "v": "1.10.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-turn-music",
+    "v": "0.5.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-fakeip-http",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-connect-huaweicloud",
+    "v": "0.4.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-task-launcher",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "stillpoint",
+    "v": "1.0.14",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@dshn/agent",
+    "v": "0.4.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-image-integrity",
+    "v": "0.1.18",
+    "tool": 12,
+    "sets": false
+   },
+   {
+    "npm": "dsh-fish-orb",
+    "v": "0.1.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-model-roles",
+    "v": "0.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-lessons",
+    "v": "0.3.3",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tool-12306",
+    "v": "0.1.6",
+    "tool": 8,
+    "sets": false
+   },
+   {
+    "npm": "hjzy-ai-studyroom-dsh",
+    "v": "1.2.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-req-scout",
+    "v": "0.1.1",
+    "tool": 7,
+    "sets": false
+   },
+   {
+    "npm": "@libraqg/dsh-memories",
+    "v": "0.1.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@dsh-harmonyos/preset-harmonyos-chat",
+    "v": "0.17.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-miaoda",
+    "v": "0.3.17",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-copy",
+    "v": "1.8.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-pet-cactus",
+    "v": "0.1.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@ander_kim/dsh-agy-acp",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@dsh-pro/dsh-connect-godagent",
+    "v": "0.2.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-doctor-plugin",
+    "v": "0.15.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dshmarket",
+    "v": "1.88.8",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-publish-helper",
+    "v": "0.26.0",
+    "tool": 19,
+    "sets": false
+   },
+   {
+    "npm": "dsh-memory-constraint",
+    "v": "0.4.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@ddnoodles/dsh-archive-manager",
+    "v": "0.1.8",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-openrouter-sync-models",
+    "v": "0.1.7",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-china-facts",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-codex-handoff",
+    "v": "0.1.2",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-device-auth",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-workpet-cat",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-workflow-library",
+    "v": "0.2.0",
+    "tool": 5,
+    "sets": false
+   },
+   {
+    "npm": "dsh-peak-guard",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-impeccable-studio",
+    "v": "0.7.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-whale-live",
+    "v": "0.3.6",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-customize-mode",
+    "v": "2.0.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-step-plan-usage",
+    "v": "0.1.1",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "@istarry/dsh-scheduled-tasks",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-grant-proposal",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-connect-doubao-plus",
+    "v": "1.8.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@mars.liu/dsh-cybernetics",
+    "v": "0.39.2",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-modelscope-pool",
+    "v": "0.11.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ai-solution-council",
+    "v": "0.1.4",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-workspace-studio",
+    "v": "0.3.10",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-manuscript-check",
+    "v": "0.1.18",
+    "tool": 12,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ralph-command",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@tanzz/dsh-skill-dashboard",
+    "v": "2.0.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-wos-pipeline",
+    "v": "0.4.0",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-phone-gateway",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ctrl-enter-submit",
+    "v": "1.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "sqs-dsh-better-input",
+    "v": "0.3.0-rc.1-sqs.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-llm-multimodal",
+    "v": "0.5.0",
+    "tool": 12,
+    "sets": false
+   },
+   {
+    "npm": "@liuhange/dsh-mcp-lazy",
+    "v": "1.0.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-downloader",
+    "v": "0.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-stage-gate",
+    "v": "0.1.1",
+    "tool": 8,
+    "sets": false
+   },
+   {
+    "npm": "dsh-workbuddy-connect-functy",
+    "v": "0.13.20",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "docker-mirror-search",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-gemini-parameter",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-skill-groups",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@goodandready/dsh-subscriptions",
+    "v": "0.9.26",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@qrak/dsh-mode-switcher",
+    "v": "1.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-task-sfx",
+    "v": "1.3.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-agnes-gen",
+    "v": "0.1.3",
+    "tool": 4,
+    "sets": true
+   },
+   {
+    "npm": "@one-dragon/dsh-rules-manager",
+    "v": "0.3.1",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mixinhub",
+    "v": "1.9.0",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-moyu-widget",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@mebular/dsh-plugin",
+    "v": "0.3.9",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-openspec-opsx",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@xixizi-kiara/dsh-godot-docs-rag",
+    "v": "0.1.1",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-fish-core",
+    "v": "0.3.1",
+    "tool": 27,
+    "sets": false
+   },
+   {
+    "npm": "dsh-depguard",
+    "v": "0.1.0",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-unsandboxed-winbash",
+    "v": "0.4.1",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "@filez/filez-cli-dsh",
+    "v": "0.2.20",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@stuga/dsh-plugin",
+    "v": "0.2.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-skill-flow",
+    "v": "0.1.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-git-forge",
+    "v": "1.4.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@aqian0/dsh-renderer",
+    "v": "0.3.0",
+    "tool": 3,
+    "sets": true
+   },
+   {
+    "npm": "dsh-done-sound",
+    "v": "0.1.15",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@libai168/dsh-tool-slack",
+    "v": "0.4.0",
+    "tool": 20,
+    "sets": false
+   },
+   {
+    "npm": "dsh-aegis",
+    "v": "1.2.2",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "harnessmm-dsh",
+    "v": "1.2.5",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-client-ui-obsidian-memory",
+    "v": "0.3.2",
+    "tool": 5,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-agentflow",
+    "v": "0.4.1",
+    "tool": 6,
+    "sets": false
+   },
+   {
+    "npm": "dsh-htmlppt-editor",
+    "v": "1.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "mbsf-compaction",
+    "v": "0.0.24",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@lnuxe/paocaiyu",
+    "v": "1.0.7",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-deepseek-peak-warning",
+    "v": "0.1.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-stock-flick",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-preview-snip",
+    "v": "0.3.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-emotion-self",
+    "v": "0.2.1",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "dsh-coding",
+    "v": "0.3.0",
+    "tool": 18,
+    "sets": false
+   },
+   {
+    "npm": "@zching_chen_/dsh-my-plugins",
+    "v": "1.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-diorama",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@fufu1437/dsh-model-commands",
+    "v": "0.3.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-github-copilot",
+    "v": "0.4.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-claude-migrator",
+    "v": "0.2.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-lit-fetch",
+    "v": "1.1.1",
+    "tool": 8,
+    "sets": false
+   },
+   {
+    "npm": "dsh-preclaim",
+    "v": "0.1.5",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-shorekeeper",
+    "v": "1.2.12",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-slim",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-repeat-guard",
+    "v": "0.3.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-log-flatten",
+    "v": "0.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-token-usage-xc",
+    "v": "0.2.27",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-copy-tool",
+    "v": "0.2.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-xmemo",
+    "v": "0.1.0",
+    "tool": 32,
+    "sets": false
+   },
+   {
+    "npm": "dsh-cd",
+    "v": "0.2.2",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "dsh-bridges",
+    "v": "0.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@zarpyk/dsh-auto-continue",
+    "v": "1.4.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-zcode-memory",
+    "v": "1.7.5",
+    "tool": 8,
+    "sets": true
+   },
+   {
+    "npm": "dsh-hoploom",
+    "v": "0.3.1",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-think-guard",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-cursorlike-sidebar",
+    "v": "0.28.0-cursorlike.4-beta.1",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "bga-dsh-workbench",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@runfa.li/dsh-web-custom",
+    "v": "0.4.1",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-codex-community",
+    "v": "1.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@byteheng/dsh-vault",
+    "v": "1.1.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "reasoning-slider",
+    "v": "0.0.9",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-stage-test",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-text-polish",
+    "v": "1.1.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ef-heartbeat",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-reattach",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-hypercompact",
+    "v": "0.2.5",
+    "tool": 3,
+    "sets": true
+   },
+   {
+    "npm": "archive-manager",
+    "v": "1.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-listen-speak",
+    "v": "1.3.0",
+    "tool": 5,
+    "sets": true
+   },
+   {
+    "npm": "@xxxzhou/hello-world",
+    "v": "1.0.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-subagent-model-config",
+    "v": "0.3.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-cet6",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-stall-guard",
+    "v": "0.1.9",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@ybkk/gate-01",
+    "v": "1.2.1",
+    "tool": 58,
+    "sets": false
+   },
+   {
+    "npm": "dsh-git-manager",
+    "v": "2.0.0",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "dsh-token-usage-widget",
+    "v": "1.0.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-flash-proxy",
+    "v": "0.2.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-harness-audit",
+    "v": "0.1.0",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-job-monitor",
+    "v": "3.6.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-group-mode",
+    "v": "0.3.7-rc.15",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-client-ui-cat",
+    "v": "0.1.21",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-usage-kimi-cn",
+    "v": "1.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@tianxiaohei6/dsh-smarthome",
+    "v": "1.5.2",
+    "tool": 56,
+    "sets": false
+   },
+   {
+    "npm": "dsh-uxml-preview",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-composer-quill",
+    "v": "0.35.13",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-repeat-tool-guard",
+    "v": "1.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@dsh-fly/dsh-plugin-fly-smart",
+    "v": "0.3.4",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "@gufch3/dsh-multi-agent",
+    "v": "0.1.4",
+    "tool": 0,
+    "sets": true
+   },
+   {
+    "npm": "dsh-key-managment",
+    "v": "1.9.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-usage-billing",
+    "v": "0.21.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@dsh-community/dsh-command-palette",
+    "v": "0.1.0-alpha.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@moyu-good/dsh-lark-bridge",
+    "v": "0.9.14",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-notify-windows",
+    "v": "0.8.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "ashareapi-dsh-plugin",
+    "v": "0.1.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@better-than-coca/dsh-session-handoff",
+    "v": "0.7.1",
+    "tool": 4,
+    "sets": true
+   },
+   {
+    "npm": "dsh-chat-log",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-rd-agent-team",
+    "v": "0.8.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-paperku",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-koboldcpp-hands",
+    "v": "0.1.1",
+    "tool": 8,
+    "sets": false
+   },
+   {
+    "npm": "@areoneplayer/dsh-feishu-bot",
+    "v": "0.1.7",
+    "tool": 6,
+    "sets": false
+   },
+   {
+    "npm": "dsh-header-balance",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@zoria-lind/dsh-ecolink-adapter",
+    "v": "1.1.1",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-global-memory",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@hfshfg/dshx",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-ai-bridge",
+    "v": "0.2.0",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tavily-search",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@onetwoten/doct-dsh-plugin",
+    "v": "0.19.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-computer-use",
+    "v": "2.7.1",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-pixelbar",
+    "v": "1.0.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-vertex-argon",
+    "v": "2.7.0",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "@francescoli/dsh-quota",
+    "v": "0.5.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-free-mode",
+    "v": "1.3.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@lidaiyue/dsh-market-indices",
+    "v": "0.3.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@deepwhale-cn/dsh-data-classify",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-search-plugin",
+    "v": "0.2.12",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "@swcmb/dsh-session-doctor",
+    "v": "1.1.0",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-clear-tool-results",
+    "v": "0.8.6",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-folders-per-session",
+    "v": "0.1.1",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-pirate-mode",
+    "v": "0.8.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-masters",
+    "v": "0.5.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@all3cn/dsh-better-sidebar-n23",
+    "v": "0.1.0",
+    "tool": 18,
+    "sets": false
+   },
+   {
+    "npm": "dsh-remote-agent",
+    "v": "0.9.12",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-messages",
+    "v": "0.3.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@yangkaile123-del/dsh-token-saver",
+    "v": "0.3.8",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@chad3814/dsh-deep-cost",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@askdkc/dsh-cli",
+    "v": "0.14.24",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "@wufeng0105/dsh-teammate-model-picker",
+    "v": "0.3.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@fang2hou/dsh-locale-ja",
+    "v": "0.7.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@lidozs55/dsh-schedule-bridge",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@argszero/dsh-stdout-denial-guard",
+    "v": "0.1.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-bib-lint",
+    "v": "0.1.0",
+    "tool": 8,
+    "sets": false
+   },
+   {
+    "npm": "dsh-opensheet-sidebar",
+    "v": "2.0.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-predict",
+    "v": "1.2.6",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-git-tree",
+    "v": "0.16.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-windows-session-notification",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-custom-logo",
+    "v": "1.0.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@miorin/dsh-approval-inbox",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-channel-qq",
+    "v": "0.1.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-claude-tui",
+    "v": "0.1.11",
+    "skip": "tarball"
+   },
+   {
+    "npm": "dsh-grok-build-policy",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-fulltext",
+    "v": "0.3.6",
+    "tool": 12,
+    "sets": true
+   },
+   {
+    "npm": "dsh-review-graph",
+    "v": "1.0.3",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@wfcj/dsh-job-board",
+    "v": "2.10.2",
+    "tool": 9,
+    "sets": false
+   },
+   {
+    "npm": "@lukstei/dsh-client-favicon",
+    "v": "0.3.0-rc.4.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-project-skills-mng",
+    "v": "0.1.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-flowgate",
+    "v": "0.1.0",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-vscode-shell",
+    "v": "0.1.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-evokit",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-dashboard",
+    "v": "1.4.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-superpowers-essentials",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-iphone-mirroring",
+    "v": "0.7.1",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-codex-bridge",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@quekenao/nano-context",
+    "v": "0.4.4",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@hosisora_ling/dsh-amphoreus",
+    "v": "0.2.0",
+    "tool": 26,
+    "sets": false
+   },
+   {
+    "npm": "dsh-sleep-memory",
+    "v": "0.6.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mcp-sync",
+    "v": "0.7.1",
+    "tool": 6,
+    "sets": false
+   },
+   {
+    "npm": "@huangqz/dsh.nudge",
+    "v": "1.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@yancy617/dsh-plugin-markdown",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-throttle",
+    "v": "1.3.0",
+    "tool": 12,
+    "sets": false
+   },
+   {
+    "npm": "@gwsbhqt/dsh-insight",
+    "v": "0.3.1",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "@alain-prot0s5/dsh-screenshot",
+    "v": "1.0.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-itab",
+    "v": "0.3.11",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@zhangxij/dsh-positions",
+    "v": "0.48.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@skzhang/dsh-appearance",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "gongwen-skill",
+    "v": "2.38.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-workspace-file-export",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-todo-freshness",
+    "v": "0.3.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-jianshuashuake",
+    "v": "0.1.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@amoswzw/dsh-macos-menu-bar",
+    "v": "0.1.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-agy-skill-sync",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-antigravity",
+    "v": "0.0.9",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@plur-ai/dsh",
+    "v": "0.25.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-minimal-ptc",
+    "v": "0.6.26",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@fengye_nobug/dsh-qq-bot",
+    "v": "0.2.12",
+    "tool": 14,
+    "sets": false
+   },
+   {
+    "npm": "dsh-screen-pet",
+    "v": "1.10.49",
+    "tool": 16,
+    "sets": true
+   },
+   {
+    "npm": "@tokensapi/dsh-connect",
+    "v": "2.8.0",
+    "tool": 10,
+    "sets": false
+   },
+   {
+    "npm": "dsh-daicat-pet",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "relay-dsh-plugin-files",
+    "v": "0.2.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-jev-ultrafast",
+    "v": "0.1.0",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "@jamolpe88/dsh-deepseek-balance",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-whale-codex-quota",
+    "v": "0.0.6",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-responses-media",
+    "v": "0.4.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-rtl-chat",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-token-plan-quota",
+    "v": "0.6.4",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-rider-mcp",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-llm-fidelity",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@tecfancy/dsh-dock-host",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@autumnpizazz/dsh-config-manager",
+    "v": "0.1.73",
+    "tool": 10,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-ssh",
+    "v": "0.1.0",
+    "tool": 6,
+    "sets": false
+   },
+   {
+    "npm": "@albertwang08/dsh-comsol",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-overview",
+    "v": "0.2.9",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-yapi-sidebar",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@zfqxuz/dsh-qq-onebot-bridge",
+    "v": "0.7.2",
+    "tool": 24,
+    "sets": true
+   },
+   {
+    "npm": "dsh-toolcast",
+    "v": "1.4.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-bin",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@dddmuc/dsh-power-menu-win",
+    "v": "0.2.7",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@99galaxy/dsh-plugin-market",
+    "v": "1.2.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tushare",
+    "v": "2.3.4",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mobile-bridge",
+    "v": "0.3.7",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-browser-hub",
+    "v": "0.2.16",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-biodata-search",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "deep-projects",
+    "v": "0.4.19",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@argszero/dsh-host-exit-marker",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@floatingdeaming/minimax-usage",
+    "v": "1.0.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@chengzhao-dev/dsh-cpp-workflow",
+    "v": "0.7.14",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-commandcode-quota",
+    "v": "0.3.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "deepseek-vision",
+    "v": "1.0.10",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@nethiel/dsh-turn-report",
+    "v": "0.1.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plan-gate",
+    "v": "0.1.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-worktree",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-portable-workspace",
+    "v": "0.1.21",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@brucecheung666/dsh-subagent-panel",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-recollection",
+    "v": "0.3.1",
+    "tool": 3,
+    "sets": true
+   },
+   {
+    "npm": "@young1lin/dsh-cc",
+    "v": "0.1.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-pavement-design-methods",
+    "v": "1.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mobile-studio",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mattpocock-skills",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-devices",
+    "v": "0.1.2",
+    "tool": 14,
+    "sets": false
+   },
+   {
+    "npm": "dsh-union-taskboard",
+    "v": "0.16.4",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-stability-audit",
+    "v": "0.13.2",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-daily-life",
+    "v": "1.3.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-diaolong",
+    "v": "0.14.0",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-mail-triage",
+    "v": "1.0.2",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@kidlab/dsh-kid-sysmon",
+    "v": "0.2.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-cowork",
+    "v": "0.2.2",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "everything-search",
+    "v": "0.0.0-stage",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-vim-keymap",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-waifu-agents",
+    "v": "0.3.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-stats-panel",
+    "v": "4.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-windows-parallel-mcp",
+    "v": "0.40.0",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-dianshu-market",
+    "v": "0.11.1",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-mcp-switch",
+    "v": "1.0.0",
+    "tool": 7,
+    "sets": true
+   },
+   {
+    "npm": "dsh-compaction-adaptive",
+    "v": "0.11.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-hazchem-check",
+    "v": "0.2.28",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-web-notes",
+    "v": "0.7.8",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-model-fallback",
+    "v": "0.5.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@wahhheee/dsh-stash",
+    "v": "0.8.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tingfeng2",
+    "v": "0.5.0",
+    "tool": 8,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mbti-jury",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-web-update",
+    "v": "1.0.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tool-guardian",
+    "v": "0.10.1-beta.1",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "opencode-dsh-computer-use",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@lylgj/dsh-terminal",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@yichen-x32/dsh-workspace-tidy",
+    "v": "0.2.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-nanny-calendar",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-canteen-retention-check",
+    "v": "0.2.16",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-bankrec",
+    "v": "0.2.14",
+    "tool": 10,
+    "sets": false
+   },
+   {
+    "npm": "dsh-zakou-pack",
+    "v": "1.7.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-pocket-relay",
+    "v": "1.0.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-token-panorama",
+    "v": "1.4.4",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ancient-echoes",
+    "v": "0.1.0",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-see-on-phone",
+    "v": "2.5.8",
+    "tool": 4,
+    "sets": true
+   },
+   {
+    "npm": "dsh-diagram",
+    "v": "0.6.1",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "ds-web",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@zhangweiii/dsh-tui",
+    "v": "0.3.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-linkage-guard",
+    "v": "0.11.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-dpk-manager",
+    "v": "2.1.70",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@adsqwui/dsh-welcome",
+    "v": "2.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-pdf-bookmarks",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-xiaobai-ledger",
+    "v": "0.52.0",
+    "tool": 10,
+    "sets": true
+   },
+   {
+    "npm": "@siuver/dsh-subagent-role",
+    "v": "0.5.0",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-plugin-backdrop",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-motion",
+    "v": "0.14.7",
+    "tool": 11,
+    "sets": false
+   },
+   {
+    "npm": "dsh-winshell",
+    "v": "1.0.5",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dock-git",
+    "v": "0.3.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-course-notes",
+    "v": "1.1.1",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@zapsaang/dsh-web-bridge",
+    "v": "0.1.0-rc.10",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tailtransit",
+    "v": "0.2.10",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@owenzhao_is_here/dsh-minimax-usage",
+    "v": "0.1.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-unlimited-retry",
+    "v": "6.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-glm-plugin",
+    "v": "1.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-foresight",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-music-deck",
+    "v": "1.0.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-model-source-filter",
+    "v": "0.3.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@neomei/dsh-client-ui-roundtable",
+    "v": "0.1.0-rc.7",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@argszero/dsh-skill-residency",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "zhizhen-pool",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-valley-clock",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-kimi-channel-guard",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "ofttold-memory",
+    "v": "0.1.39",
+    "tool": 5,
+    "sets": false
+   },
+   {
+    "npm": "dsh-gatekeeper",
+    "v": "0.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@hsinsekai-nanami/dsh-usage",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@pananfly/dsh-opencode-acp",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-enable-browser-computer",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@miorin/dsh-subtle-sidebar",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-turn-diff",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@hy-sde-org/dsh-av",
+    "v": "0.3.0-rc.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-interrupted-resume",
+    "v": "0.2.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@cnzgray/dsh-claude-marketplace-bridge",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-harmonyos-hiboard",
+    "v": "0.11.0",
+    "tool": 8,
+    "sets": true
+   },
+   {
+    "npm": "deepseek-harness-wecom",
+    "v": "0.1.5",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@guojing6/dsh-webchat",
+    "v": "4.7.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@xlcongi/dsh-plugin-kanban",
+    "v": "0.1.4",
+    "tool": 12,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ui-thai",
+    "v": "1.2.1",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-colophon",
+    "v": "0.5.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-compat-vet",
+    "v": "0.3.2",
+    "tool": 0,
+    "sets": true
+   },
+   {
+    "npm": "dsh-xp-luna",
+    "v": "1.3.17",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-connect-trae",
+    "v": "4.19.26",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-multi-candidate",
+    "v": "1.1.3",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "white-for-dsh",
+    "v": "1.0.23",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-quant",
+    "v": "0.92.0",
+    "tool": 118,
+    "sets": true
+   },
+   {
+    "npm": "dsh-outer-brain",
+    "v": "0.1.10",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-redo",
+    "v": "0.9.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@soffits/dsh-points",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-deepread",
+    "v": "1.0.1",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ronghuamofang",
+    "v": "0.4.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ui-workbench",
+    "v": "1.3.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-grill-first",
+    "v": "1.0.1",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-canvas-tsx-sidebar",
+    "v": "0.7.36",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-video-creator",
+    "v": "0.1.4",
+    "tool": 14,
+    "sets": false
+   },
+   {
+    "npm": "dsh-describe-image",
+    "v": "0.1.2",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-onepool",
+    "v": "1.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@accremind/dsh-plugin",
+    "v": "0.2.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@huanlin/dsh-plugin-better-sidebar-plugin-office",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-minimax-voice",
+    "v": "0.2.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-skill-panel",
+    "v": "1.3.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-go-gh-prv",
+    "v": "0.3.17",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-dock",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-origin-rvc-check",
+    "v": "0.2.27",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-alice-memory",
+    "v": "3.0.0",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-transfer-dock",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "opencode-clean-arch",
+    "v": "0.5.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@xiaozou-wine/mention-tooltip",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@artenx/dshb",
+    "v": "0.1.75",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-attachment-downscale",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-task-runner",
+    "v": "1.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@specstream/dsh-plugin",
+    "v": "0.3.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-gongwen-flow-check",
+    "v": "0.2.26",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-jev-advisor",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@xiaozou-wine/workspace-drop",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-token-war",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-sight",
+    "v": "0.3.1",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "anywork-library-plugin",
+    "v": "0.2.16",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@loommii/dsh-input-history",
+    "v": "0.4.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-memory-band",
+    "v": "0.2.3",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@xlight-oss/visionary-dsh",
+    "v": "0.8.0",
+    "tool": 12,
+    "sets": false
+   },
+   {
+    "npm": "dsh-chat-process-colors",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@dsh2030/session-delete",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@sutong12/dsh-mcp-lazy",
+    "v": "0.13.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@miorin/dsh-composer-queue-indicator",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@argszero/cordis-plugin-turn-budget-guard",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-inksoul",
+    "v": "0.7.0-rc.3",
+    "tool": 16,
+    "sets": false
+   },
+   {
+    "npm": "@cola1900/dsh-ppt",
+    "v": "0.7.1",
+    "tool": 30,
+    "sets": true
+   },
+   {
+    "npm": "dsh-helper",
+    "v": "0.20.2",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-community-hot",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-guidedog",
+    "v": "1.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tender-extract",
+    "v": "0.2.27",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-md-overlay",
+    "v": "0.3.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-vetting",
+    "v": "0.5.6",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@argszero/cordis-plugin-inbox-input-guard",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-latex-workshop",
+    "v": "0.2.1",
+    "tool": 18,
+    "sets": false
+   },
+   {
+    "npm": "@kyorakuyk/dsh-plugin-manager",
+    "v": "0.1.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-usage-statistics-panel",
+    "v": "0.3.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mobile-next",
+    "v": "0.2.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-workspace-optimize",
+    "v": "0.2.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-trustats-patent",
+    "v": "0.1.15",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-wikipali-plugins",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@dr-co/dsh-nc",
+    "v": "1.6.8",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-knj-obsidian",
+    "v": "2026.12.17",
+    "tool": 58,
+    "sets": false
+   },
+   {
+    "npm": "dsh-map-tools",
+    "v": "0.7.4",
+    "tool": 11,
+    "sets": false
+   },
+   {
+    "npm": "dsh-hr-plugin",
+    "v": "0.1.1",
+    "tool": 60,
+    "sets": false
+   },
+   {
+    "npm": "dsh-zcode-cua",
+    "v": "1.3.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-wsl-tool",
+    "v": "2.3.3",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-eval-control",
+    "v": "0.5.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-clawrouter",
+    "v": "0.15.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tool-accurate-vision",
+    "v": "0.1.0",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-lan-web-access",
+    "v": "0.1.10",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-export-check",
+    "v": "0.1.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-jump-top",
+    "v": "0.1.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-proxy-toggle",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-auctor",
+    "v": "0.1.6",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mont-bidcopilot",
+    "v": "0.5.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-atlas",
+    "v": "0.2.17",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "mimo-vision",
+    "v": "0.1.0",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-hxc-blog",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@zhengjunyao/dsh-mcp-manager",
+    "v": "0.1.2",
+    "tool": 9,
+    "sets": false
+   },
+   {
+    "npm": "dsh-global-task-list",
+    "v": "0.4.3",
+    "tool": 7,
+    "sets": false
+   },
+   {
+    "npm": "dsh-message-gateway",
+    "v": "0.1.48",
+    "tool": 7,
+    "sets": false
+   },
+   {
+    "npm": "@zoytown/dsh-avatar",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@aiwayds/dsh-mcp-adapter",
+    "v": "0.8.5",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@octagon-teams/dsh-octagon-alerts",
+    "v": "0.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-dshm",
+    "v": "0.1.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@jrmatherly/dsh-ai-kb",
+    "v": "0.1.1",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-social-collector",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-browser-use",
+    "v": "0.1.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-keys-manager",
+    "v": "0.5.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "claraconverts",
+    "v": "1.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@wangjunjian/dsh-github-trending",
+    "v": "0.2.0",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-smarthome",
+    "v": "1.4.0",
+    "tool": 56,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-categories",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-chatops-mcp",
+    "v": "1.9.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@argszero/dsh-effort-default-fallback",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-domain-proxy",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-agent-preset-studio",
+    "v": "0.2.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tiktok-browser-local",
+    "v": "0.2.9",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-qms-capa",
+    "v": "0.2.13",
+    "tool": 8,
+    "sets": false
+   },
+   {
+    "npm": "@iggylove/dsh-sheets",
+    "v": "1.0.0",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "@jipika/dsh-advisor",
+    "v": "0.1.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-preset-workbench",
+    "v": "1.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-remote-connect",
+    "v": "1.3.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@xiaoweiq66/dsh-plugin-manager",
+    "v": "1.0.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tauri-turnrewind",
+    "v": "0.3.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-hitl",
+    "v": "0.5.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@purea/dsh-mcp-manager",
+    "v": "0.0.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@masterbble/dsh-coo-pet",
+    "v": "0.6.29",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@6starlong/dsh-plugins",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mnemo",
+    "v": "0.2.2",
+    "tool": 5,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ink-whale",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@yifanfff/dsh-client-ui-sedentary-whale",
+    "v": "0.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mcp-apps",
+    "v": "0.3.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-claude-code-delegate",
+    "v": "1.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-home-sync",
+    "v": "0.2.11",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-prompt-tool",
+    "v": "6.8.2",
+    "tool": 27,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-control-your-development",
+    "v": "1.6.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-recent",
+    "v": "0.1.8",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@precinct/quire",
+    "v": "0.2.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-bili-whale-safever-by-jediliu",
+    "v": "0.5.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-chat",
+    "v": "0.1.0-rc.110",
+    "tool": 16,
+    "sets": false
+   },
+   {
+    "npm": "@ak-103u/cline-upstream-provider",
+    "v": "0.1.7",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@huanlin/dsh-plugin-deepseek-voice-input",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mengshi-projects",
+    "v": "0.6.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-claude-code-provider",
+    "v": "0.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-speak-up",
+    "v": "0.3.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tokenledger",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-knowledge-base",
+    "v": "0.1.0",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-bug-gps",
+    "v": "1.0.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@milesc1616-hue/dsh-balance",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-benchup",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-addtochat",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-codegraph-visualizer",
+    "v": "0.3.1",
+    "tool": 30,
+    "sets": false
+   },
+   {
+    "npm": "dsh-fast-mode",
+    "v": "1.7.50",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-cmd-guard",
+    "v": "0.4.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-reply-overlay",
+    "v": "0.2.6",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@alwith-ai/dsh-agent",
+    "v": "0.4.6",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-prompt-scope",
+    "v": "0.3.3",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "project-node-memory",
+    "v": "1.7.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "cursor-to-dsh",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-jev-progress",
+    "v": "0.5.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@dsh-fly/dsh-plugin-fly-engagement",
+    "v": "0.2.0",
+    "tool": 8,
+    "sets": false
+   },
+   {
+    "npm": "dsh-agentswarm",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-find-plugin",
+    "v": "0.4.0",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-sweeper",
+    "v": "1.0.10",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@tommyfang/gh-tea-npm-dsh",
+    "v": "0.1.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@mkaliezz/dsh-test-runner",
+    "v": "0.2.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-coordination-bridge",
+    "v": "0.3.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-oh-my-claude",
+    "v": "1.8.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ssh-ops",
+    "v": "0.4.17",
+    "tool": 32,
+    "sets": false
+   },
+   {
+    "npm": "dsh-solution-ledger",
+    "v": "0.3.2",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-opencode-usage-dashboard",
+    "v": "1.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-voice-control",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-delegate-router",
+    "v": "0.4.5",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ungrouped-sessions",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@duo-stack/dsh-session-manager",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "source-code-mgmt",
+    "v": "1.25.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-peak-usage",
+    "v": "0.2.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-clean",
+    "v": "1.6.6",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-statusline-plus",
+    "v": "0.2.8",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-toggle-manager",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@soumendudas22/dsh-turn-timeline",
+    "v": "1.0.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-realtimeavatar",
+    "v": "0.1.1",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "gitee-ai-employee",
+    "v": "1.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-subagent-codex-plus",
+    "v": "0.8.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@libai168/dsh-tool-jira",
+    "v": "0.3.1",
+    "tool": 16,
+    "sets": false
+   },
+   {
+    "npm": "@restregular/dsh-canon-keeper",
+    "v": "0.6.1",
+    "tool": 8,
+    "sets": true
+   },
+   {
+    "npm": "dsh-plugin-compare",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@cassius0924/dsh-medals",
+    "v": "0.4.1",
+    "skip": "unreadable"
+   },
+   {
+    "npm": "dsh-lantai",
+    "v": "0.2.1",
+    "tool": 5,
+    "sets": false
+   },
+   {
+    "npm": "dsh-kolors",
+    "v": "0.3.3",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "@zhengxiantai/dsh-mindmap",
+    "v": "0.12.6",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@takboo/dsh-session-bin",
+    "v": "0.3.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-help-me-to-ask",
+    "v": "1.0.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@qiniu/dsh-agentapi",
+    "v": "0.1.3",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-synapse",
+    "v": "0.5.13",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-autonomy",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@iasiv5/dsh-skip-browser-auth",
+    "v": "0.5.6",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-android-tool",
+    "v": "0.2.7",
+    "skip": "tarball"
+   },
+   {
+    "npm": "dsh-gemini-argon",
+    "v": "0.7.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@deepwhale-cn/dsh-asr-local",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@starpickerr/dsh-fudan-elearning",
+    "v": "0.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@deepwhale-cn/dsh-tts-batch",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-doom-loop-guard",
+    "v": "1.6.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tool-folder",
+    "v": "0.3.2",
+    "tool": 4,
+    "sets": true
+   },
+   {
+    "npm": "@jalilahmad.fazeli/deepseek-peak-indicator",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-veil",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-book-library",
+    "v": "1.29.3",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-molecular-viewer",
+    "v": "0.2.7",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-openui-studio",
+    "v": "0.1.2",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-replay-studio",
+    "v": "0.1.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@kaczev/dsh-imagen",
+    "v": "1.6.0",
+    "tool": 5,
+    "sets": false
+   },
+   {
+    "npm": "@boyingliu01/dsh-plugin-xp-gate",
+    "v": "0.41.151",
+    "tool": 13,
+    "sets": false
+   },
+   {
+    "npm": "dsh-lights-bridge",
+    "v": "0.3.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-file-resource",
+    "v": "0.4.9",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-stock-pet",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-dice-game",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "deskpet-guard",
+    "v": "0.4.1",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@hexiaowu/dsh-mcp-config",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@kabxx/dsh-input-history",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-cn-menu-kit",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-wechat-gateway",
+    "v": "0.2.8",
+    "tool": 22,
+    "sets": false
+   },
+   {
+    "npm": "dsh-crwu-workbench",
+    "v": "0.0.46",
+    "skip": "tarball"
+   },
+   {
+    "npm": "@hxhxh/dsh-tray-restart",
+    "v": "0.3.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-agentfacade",
+    "v": "0.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-stalegreen",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-slice",
+    "v": "0.3.1",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@ruhooai/dsh-tui",
+    "v": "0.1.0-rc.9",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-acp-client",
+    "v": "0.5.2",
+    "tool": 0,
+    "sets": true
+   },
+   {
+    "npm": "dsh-session-favorites",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-fovea",
+    "v": "0.5.1",
+    "tool": 10,
+    "sets": false
+   },
+   {
+    "npm": "dsh-deslop",
+    "v": "1.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@blackthunder2191026/dsh-deepseek-usage",
+    "v": "1.2.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "whale-persona",
+    "v": "0.17.7",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ambient-ui",
+    "v": "1.4.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@theshyxin/dsh-tui-gitee-panel",
+    "v": "1.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-model-pricing",
+    "v": "0.6.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-omg",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@qianhaoq/dsh-dota2ai",
+    "v": "0.2.255",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tokmeter",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@rkfg/dsh-notify-browser",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-web-scout",
+    "v": "1.33.1",
+    "tool": 7,
+    "sets": false
+   },
+   {
+    "npm": "@dsh-bio/dsh-bio-genie",
+    "v": "0.6.53",
+    "tool": 21,
+    "sets": false
+   },
+   {
+    "npm": "dsh-oomol",
+    "v": "1.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-herdr-bridge",
+    "v": "0.4.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-artifact-wall",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-image-bridge",
+    "v": "0.2.7",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-needs-you-mac",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-image-rescue",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-sidebar-session-delete",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@jiashengfu/theme-studio",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-conversation-archive",
+    "v": "1.3.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@deepwhale-cn/dsh-industry-food",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-font-probe",
+    "v": "2.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@danielng23/dsh-edex-novafleet-ui",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-balance-panel",
+    "v": "0.3.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tokensaver",
+    "v": "0.1.1",
+    "tool": 8,
+    "sets": true
+   },
+   {
+    "npm": "dsh-report-summarizer",
+    "v": "1.0.1",
+    "tool": 6,
+    "sets": false
+   },
+   {
+    "npm": "dsh-atn",
+    "v": "0.7.0",
+    "tool": 16,
+    "sets": true
+   },
+   {
+    "npm": "@yulianjie/dsh-brain",
+    "v": "0.6.0",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "the-binding-of-dsh",
+    "v": "0.1.10",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-pubmed",
+    "v": "0.4.4",
+    "tool": 3,
+    "sets": true
+   },
+   {
+    "npm": "dsh-plugin-width-slider",
+    "v": "2.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-round-cost-meter",
+    "v": "1.0.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tinyfish-search",
+    "v": "0.27.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-recent-deliverables",
+    "v": "1.7.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@vibeinging/dsh-session-teams",
+    "v": "0.1.2",
+    "tool": 12,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-namecards-plus",
+    "v": "0.7.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-napcat-bridge",
+    "v": "0.3.6",
+    "tool": 71,
+    "sets": false
+   },
+   {
+    "npm": "dsh-judgment",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-claude-import",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-notes-plugin",
+    "v": "0.6.11",
+    "tool": 5,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-guard",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-auto-model-routing",
+    "v": "0.8.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-whale-widget-plus",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@wdlpiaoyi/dsh-matriline",
+    "v": "0.12.2",
+    "tool": 4,
+    "sets": true
+   },
+   {
+    "npm": "dsh-turn-preset-router",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@ccr-wer/dsh-local-review-loop",
+    "v": "0.4.2",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-image-generation",
+    "v": "0.1.6",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@jamesguooo/dsh-raccoon-connect",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@luosuqwq/dsh-diagram",
+    "v": "0.1.9",
+    "tool": 8,
+    "sets": true
+   },
+   {
+    "npm": "@sessionbus/dsh",
+    "v": "0.2.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-disk-space",
+    "v": "1.1.0",
+    "tool": 5,
+    "sets": false
+   },
+   {
+    "npm": "dsh-expert",
+    "v": "0.5.34",
+    "tool": 8,
+    "sets": false
+   },
+   {
+    "npm": "@yeqingtang/dsh-task-watcher-plugin",
+    "v": "0.5.6",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@studyzy/dsh-i-am-rich",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-remote-plugin",
+    "v": "0.9.5",
+    "skip": "tarball"
+   },
+   {
+    "npm": "dsh-go-view",
+    "v": "0.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "modelspoke",
+    "v": "0.5.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-find-any",
+    "v": "1.0.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ui-cost-meter",
+    "v": "1.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-client-ui-dracula",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-image-ctx-menu",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@jichong/dsh-voice-stream",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ppt-creator",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-write-gate",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "openharness-reply-in-cn",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-translate-tab",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-workbuddy-panel",
+    "v": "0.5.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-server-directory",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-message-cite",
+    "v": "0.2.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-palette",
+    "v": "0.2.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-palette",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-composer-snippets",
+    "v": "0.3.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-remote-headless-bridge",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-model-rotation",
+    "v": "0.8.2",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@nacocx/dsh-ui-context-menu",
+    "v": "0.3.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@wuhuizuo/dsh-conductor",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-turncate",
+    "v": "0.1.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-workbench-suite",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-taskbearing",
+    "v": "0.3.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@yinguobing/dsh-video-gen",
+    "v": "0.2.1",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-web-search-kagi",
+    "v": "0.2.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@sivancola/dsh-deepseek-search",
+    "v": "0.3.0",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-drillr",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-prompt-palette",
+    "v": "0.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-cost-balance-chip",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-project-orchestrator",
+    "v": "1.6.0",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "dsh-trail-bundle",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plot-viewer",
+    "v": "1.6.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@zephinel/dsh-intelligent-ui",
+    "v": "0.7.2",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-flick",
+    "v": "0.2.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@ban-sky/dsh-github",
+    "v": "1.2.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "anan-thermal-monitor",
+    "v": "1.0.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ai-news",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@deepwhale-cn/dsh-shot-verify",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-push-to-talk",
+    "v": "0.6.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@bittersmilezzz/dsh-asr-voice",
+    "v": "0.4.7",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@sulytwelve/dsh-tool-output-compress",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-logcat-plugin",
+    "v": "0.9.6",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-issue2pr",
+    "v": "0.4.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-opc",
+    "v": "0.1.98",
+    "tool": 13,
+    "sets": false
+   },
+   {
+    "npm": "dsh-verify",
+    "v": "0.13.3",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@sieuno/dsh-native-collab",
+    "v": "0.5.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-prompt-snippets",
+    "v": "1.5.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-game-tidemark-sample-map",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-objective-router",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-deepleet",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-panel-opacity",
+    "v": "1.0.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-touchline",
+    "v": "1.5.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mc-zdy-all",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-design-styles",
+    "v": "0.1.0",
+    "tool": 6,
+    "sets": false
+   },
+   {
+    "npm": "dsh-cuda",
+    "v": "0.1.0",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "dsh-bar",
+    "v": "0.4.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-chartlab",
+    "v": "0.1.1",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-xsession",
+    "v": "0.1.2",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@xfufu/dsh-auto-continue",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-claude-live",
+    "v": "0.1.1",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-aquarium",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-locale-vi",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@lyteboat/base",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "fexp-file-explorer",
+    "v": "1.6.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@goodandready/dsh-russian-lang",
+    "v": "0.4.57",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "cg-shell-janitor",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-auto-approve",
+    "v": "0.8.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ai-digest",
+    "v": "0.1.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-kymemory",
+    "v": "0.2.0",
+    "tool": 12,
+    "sets": true
+   },
+   {
+    "npm": "dsh-copilot-diff",
+    "v": "0.8.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@danielng23/dsh-edex-nexus-ui",
+    "v": "0.1.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-skill-compat-plus",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-reverse-plugin",
+    "v": "0.3.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@moruteaven/dsh-model-quickslots",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-quick-buttons",
+    "v": "0.1.0",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "@puwenhui/dsh-md2docx",
+    "v": "0.1.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-custom-workspace",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-baton-host",
+    "v": "0.7.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-tiered-compaction",
+    "v": "0.4.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@xt230/dsh-ppt-master",
+    "v": "1.4.0",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-pm-workbench",
+    "v": "2.2.5",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-trigger-task",
+    "v": "0.5.0",
+    "tool": 14,
+    "sets": false
+   },
+   {
+    "npm": "dsh-web-enhanced",
+    "v": "0.21.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-smart-file-butler",
+    "v": "1.0.4",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@apecube/dsh-spend-trend",
+    "v": "1.4.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-workspace-tags",
+    "v": "0.4.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-preset-codex",
+    "v": "0.7.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@dsh-plugin/dsh-session-tree",
+    "v": "0.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-answer-mode",
+    "v": "0.3.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-no-runtime",
+    "v": "1.0.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-work-out",
+    "v": "1.1.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-hub-oauth-gateway",
+    "v": "1.13.6",
+    "tool": 5,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-rescue",
+    "v": "1.0.2",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@lsfcy/dsh-composer-predictions",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-prove",
+    "v": "0.1.3",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "web-search-panel",
+    "v": "1.4.0",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-vision-proxy-route",
+    "v": "0.1.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-previous-session",
+    "v": "0.3.25",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-user-question-nav",
+    "v": "0.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-message-amend",
+    "v": "0.1.8",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dwguard-dsh-hmos",
+    "v": "1.1.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-console-hm",
+    "v": "0.9.1",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-effort-pilot",
+    "v": "1.0.2",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-voice-loop",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "pomasa-studio",
+    "v": "0.3.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-littlestar-meeting",
+    "v": "6.18.54",
+    "tool": 20,
+    "sets": false
+   },
+   {
+    "npm": "dsh-lan-bridge",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-channel-weixin",
+    "v": "0.5.2",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-progressive-tools",
+    "v": "0.2.3",
+    "tool": 12,
+    "sets": true
+   },
+   {
+    "npm": "dsh-design-studio",
+    "v": "2.10.2",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ears",
+    "v": "0.4.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-deepseek-import",
+    "v": "0.5.1",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "@gooftoken/dsh-gooftoken-ui",
+    "v": "0.1.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@wanghailong0419/dsh-skill-manager",
+    "v": "0.1.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-english-gym",
+    "v": "0.9.15",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "@dsh-electron/dsh-plugin-multi-root-workspace",
+    "v": "0.1.30",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-github-review-sessions",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-one-click-launcher",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mading-toolbox",
+    "v": "0.3.0",
+    "tool": 5,
+    "sets": false
+   },
+   {
+    "npm": "dsh-rule-manager",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mindmap",
+    "v": "0.18.15",
+    "tool": 9,
+    "sets": false
+   },
+   {
+    "npm": "dsh-toolbox-bundle",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@nn12138/dsh-voice",
+    "v": "0.2.6",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "antigravity-executor",
+    "v": "0.8.0",
+    "tool": 6,
+    "sets": false
+   },
+   {
+    "npm": "dsh-vision-pro-bridge",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-airlock",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@sanqi-normal/dsh-webui-market-plugin",
+    "v": "0.5.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@fsyyft-ai/dsh-feishu-bridge",
+    "v": "0.1.10",
+    "tool": 1,
+    "sets": false
+   },
+   {
+    "npm": "@spectershell/dsh-harness-zcode",
+    "v": "0.2.0",
+    "tool": 12,
+    "sets": true
+   },
+   {
+    "npm": "dsh-tvkt-vi",
+    "v": "0.5.2",
+    "tool": 7,
+    "sets": false
+   },
+   {
+    "npm": "visual-review",
+    "v": "1.0.1",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "@ancircle0/dsh-archive-ext",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@young1lin/dsh-remote-computer",
+    "v": "0.1.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-context-zip",
+    "v": "0.1.10",
+    "tool": 14,
+    "sets": true
+   },
+   {
+    "npm": "@cyansalt/dsh-ark-profile",
+    "v": "0.1.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-pet-seen",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-wall",
+    "v": "1.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-voice-push-to-talk",
+    "v": "1.0.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@aerovato/operator-deepseek",
+    "v": "0.5.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-r-runner",
+    "v": "0.1.6",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-web-password-auth",
+    "v": "0.9.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@clarkchan/dsh-ds4-service",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@xinxing1708/dsh-codex-style",
+    "v": "0.3.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-mercury-diffusion",
+    "v": "0.2.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-deepseek-quota-bar",
+    "v": "0.6.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@jjh32456/longlive",
+    "v": "2.5.0",
+    "tool": 3,
+    "sets": false
+   },
+   {
+    "npm": "dsh-ai-for-memory",
+    "v": "0.8.8",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "@lanxi266/dsh-cluster-plugin",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-plugin-message-retry",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "auto-vision",
+    "v": "1.0.1",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-seal-scripts",
+    "v": "0.7.4",
+    "tool": 4,
+    "sets": false
+   },
+   {
+    "npm": "@dsh-pulse/dsh-hermes-bridge",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-liang-backdrop",
+    "v": "1.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@rennimars/dsh-weknora-memory",
+    "v": "0.5.3",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "@timgong/dsh-public-access",
+    "v": "2.4.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@stealthpro/dsh-composer-balance",
+    "v": "1.2.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-context-flow",
+    "v": "0.6.19",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-client-ui-paopaocat",
+    "v": "0.3.4",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-douyin-oem-touliu-report",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-netcafe-writer",
+    "v": "0.1.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@4fu/dsh-arbor-bundle",
+    "v": "2026.1110.5",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@dopilot/dsh-plugin-image-gen",
+    "v": "0.1.0",
+    "tool": 2,
+    "sets": false
+   },
+   {
+    "npm": "dsh-freehand-context",
+    "v": "2.3.0",
+    "tool": 1,
+    "sets": true
+   },
+   {
+    "npm": "@weidows/dsh-git",
+    "v": "0.7.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-session-bar",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-command-code-routing",
+    "v": "1.0.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-subagent-pi-plus",
+    "v": "0.8.0",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-island-codex",
+    "v": "0.3.1",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@oakvideoeditor/oak-deepseek-plugin",
+    "v": "0.1.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-write-guard",
+    "v": "0.8.1",
+    "tool": 12,
+    "sets": true
+   },
+   {
+    "npm": "dsh-session-status-hub",
+    "v": "0.6.2",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "@hs666-ai/dsh-tencent-docs-bridge",
+    "v": "0.2.3",
+    "tool": 0,
+    "sets": false
+   },
+   {
+    "npm": "dsh-video-storyboard",
+    "v": "0.9.0",
+    "tool": 19,
+    "sets": true
+   },
+   {
+    "npm": "dsh-native-audio",
+    "v": "0.1.0-alpha.2",
+    "tool": 2,
+    "sets": true
+   },
+   {
+    "npm": "dsh-cosplay-studio",
+    "v": "2.1.0",
+    "tool": 0,
+    "sets": false
+   }
+  ]
+ }
+}

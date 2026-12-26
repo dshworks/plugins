@@ -418,22 +418,30 @@ const ecosystemBytes = write("ecosystem.json", {
 // decision needs (proof, an npm install path, and at least one star), which
 // means it rotates on its own as the registry moves.
 //
+// The proof has to be from the dsh a visitor installs. On 2026-12-22 the slot
+// held an entry pushed that day and last checked under 0.1.0-rc.8, four months
+// earlier: the freshest push on the page over the stalest verdict. While no
+// entry has been checked under a new `latest` yet, the older rule stands in,
+// and the printed rule is always the one that was applied.
+//
 // The rule is here rather than in the page so the page cannot quietly change
 // it. If this slot ever becomes purchasable it stops being a specimen, and
 // the four seats exist precisely so it never has to.
-const specimenOf = (list) =>
-  list
-    // `status !== broken` is not a quality filter — it is the one case where
-    // showing the entry would hand the visitor an install command for a
-    // repository that no longer exists, on the surface whose entire promise is
-    // that its commands are real.
-    .filter((e) => e.proof && e.npm && e.stars >= 1 && e.status !== "broken")
-    .sort((a, b) => (a.pulse.days ?? 1e9) - (b.pulse.days ?? 1e9) || b.stars - a.stars)[0] ?? null;
+const shipping = ecosystem?.release?.version ?? null;
+const complete = entries
+  // `status !== broken` is not a quality filter — it is the one case where
+  // showing the entry would hand the visitor an install command for a
+  // repository that no longer exists, on the surface whose entire promise is
+  // that its commands are real.
+  .filter((e) => e.proof && e.npm && e.stars >= 1 && e.status !== "broken")
+  .sort((a, b) => (a.pulse.days ?? 1e9) - (b.pulse.days ?? 1e9) || b.stars - a.stars);
+const current = complete.find((e) => shipping && e.verifiedAgainst === shipping);
 
-const specimen = specimenOf(entries);
+const specimen = current ?? complete[0] ?? null;
 const specimenBytes = write("specimen.json", {
   built: TODAY,
-  rule: "freshest entry carrying a proof file, an npm install path, and at least one star",
+  rule: "freshest entry carrying a proof file, an npm install path, and at least one star"
+    + (current ? `, among those checked under dsh ${shipping}` : ""),
   plugin: specimen && {
     slug: specimen.slug, name: specimen.name, repo: specimen.repo, npm: specimen.npm,
     description: specimen.description, tag: specimen.tag, tags: specimen.tags,

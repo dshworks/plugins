@@ -181,7 +181,8 @@ Other changes:
 - `apply_patch` is offered beside `edit` by default.
 - The model behind `deepseek-flash` changed on 2026-12-14 as well: it now
   serves DeepSeek-V4.1-Flash-1214, at the same price
-  ([release note](https://api-docs.deepseek.com/news/news261214/)).
+  ([release note](https://api-docs.deepseek.com/news/news261214/)). See
+  [our note on V4.1-Flash-1214](/notes/flash-1214-and-the-bare-hello).
 
 ## What this cannot see
 

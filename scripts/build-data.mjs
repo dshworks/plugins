@@ -86,7 +86,8 @@ const themes = themesFile.themes ?? [];
 const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const takenSlugs = new Set();
 const entries = raw.map((p) => {
-  let s = slug(p.name);
+  // A repo can be named "-", and an empty slug has no page: /p/ redirects.
+  let s = slug(p.name) || slug(p.repo.split("/")[0]);
   while (takenSlugs.has(s)) s = `${s}-${slug(p.repo.split("/")[0])}`;
   takenSlugs.add(s);
   return {

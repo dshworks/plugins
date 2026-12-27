@@ -3,6 +3,8 @@ title: dsh 0.3.0-rc.4 is latest, and a range written for 0.2 refuses it
 summary: npm's latest tag left dsh 0.2.2-rc.5 for 0.3.0-rc.1 on 2026-12-14 and has pointed at 0.3.0-rc.4 since 2026-12-18. dsh's install check is the same code, but 0.3.0 falls outside every range written ^0.2.x or <0.3.0-0. Of 16,989 published plugins measured on 2026-12-19, rc.4 refuses 1,751 that rc.5 installs, all five of ours among them, and admits 811 that rc.5 refuses. For a plugin the step from rc.5 is 138 upgrade guides at once, among them React 19, Node 24.22.3, web routes that need sign-in, and eight packages gone from the install.
 ---
 
+Update, 2026-12-27: `latest` is now 0.4.0-rc.1. See [the newer note](/notes/dsh-040-rc1-is-latest).
+
 npm published `@deepseek-ai/dsh` 0.3.0-rc.1 on 2026-12-12 under `next`.
 Between 02:28 and 06:31 UTC on 2026-12-14, `latest` moved to it from 0.2.2-rc.5.
 rc.2 and rc.3 followed as `latest` within hours of publishing. rc.4 was

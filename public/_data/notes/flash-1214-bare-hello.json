@@ -8,6 +8,7 @@
   "thinkingOffTemperature0": {"runs": 10, "broken": 10},
   "about200TokensOfContextThinkingOn": {"runs": 20, "broken": 0}
  },
+ "recheck20261227": {"systemFingerprint": "unchanged", "thinkingOffTemperature0": {"runs": 6, "broken": 6}, "reportedToDeepSeek": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1847"},
  "seenByOthers": {
   "flash1017": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/discussions/33",
   "weightsTrace": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/discussions/26",

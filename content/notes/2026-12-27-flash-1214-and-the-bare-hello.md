@@ -1,6 +1,6 @@
 ---
 title: deepseek-flash now serves V4.1-Flash-1214, and a bare "hello" breaks it
-summary: Since 2026-12-14 every Flash model name on DeepSeek's API runs DeepSeek-V4.1-Flash-1214, at the same price. In our runs it corrupts short replies when a chat holds almost no context. A bare "hello" came back broken 34 times in 60 on 2026-12-14, and it still breaks on 2026-12-26. About 200 tokens of system prompt cleared it in every run we made. dsh's own calls carry far more context than that. A plugin or app that sends the model a one-line prompt does not.
+summary: Since 2026-12-14 every Flash model name on DeepSeek's API runs DeepSeek-V4.1-Flash-1214, at the same price. In our runs it corrupts short replies when a chat holds almost no context. A bare "hello" came back broken 34 times in 60 on 2026-12-14, and it still broke on 2026-12-27. About 200 tokens of system prompt cleared it in every run we made. dsh's own calls carry far more context than that. A plugin or app that sends the model a one-line prompt does not.
 ---
 
 DeepSeek [released V4.1-Flash-1214](https://api-docs.deepseek.com/news/news261214/)
@@ -89,6 +89,9 @@ That limit fits our runs, where about 200 tokens were enough. We did not repeat
 the tests on the weights. When we read the three Hugging Face threads on
 2026-12-26, nobody from DeepSeek had replied in them.
 
+We reported it to DeepSeek on 2026-12-27, with the request and the counts:
+[DeepSeek-V3#1847](https://github.com/deepseek-ai/DeepSeek-V3/issues/1847).
+
 ## Where dsh stands
 
 dsh's agent calls carry long system prompts: one headless call we counted sent
@@ -102,7 +105,8 @@ that, and neither is a quick `curl` test of the API.
 
 - The counts are from 2026-12-14 unless a line says otherwise, all on one build.
   On 2026-12-26 we repeated three of the tests: "hello" with thinking on, "hello"
-  at temperature 0 (10 of 10 broke) and 200 tokens of context (0 of 20).
+  at temperature 0 (10 of 10 broke) and 200 tokens of context (0 of 20). On
+  2026-12-27 we repeated only temperature 0, 6 times, and all 6 broke.
 - Our detector misses a broken reply that swaps in a real word, so every count
   is a floor. We read the flagged replies by hand.
 - 190 clean runs put the rate with enough context below about 1.6%, at 95%

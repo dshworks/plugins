@@ -1,6 +1,6 @@
 ---
 title: dsh 0.4.0-rc.1 is latest, and it refuses one in five plugins that 0.3 installs
-summary: npm's latest tag moved to dsh 0.4.0-rc.1 on 2026-12-27. Of 15,402 published plugins that 0.3.0-rc.5 installs, it refuses 3,382, the published versions of all five of ours among them, because their version ranges stop before 0.4. Starting it once also upgrades your workspace file, and dsh 0.3 cannot read it after that. Copy two files first, or pin 0.3.0-rc.5 until your plugins catch up.
+summary: npm's latest tag moved to dsh 0.4.0-rc.1 on 2026-12-27. Of 15,402 published plugins that 0.3.0-rc.5 installs, it refuses 3,382 because their version ranges stop before 0.4. All five of ours were among them until 2026-12-28. Starting it once also upgrades your workspace file, and dsh 0.3 cannot read it after that. Copy two files first, or pin 0.3.0-rc.5 until your plugins catch up.
 ---
 
 `latest` is what `npx @deepseek-ai/dsh` runs. It moved twice in three days: from
@@ -76,8 +76,10 @@ Run your plugin on 0.4.0-rc.1 first. Then write the fourth row like this:
 
 If a plugin you use is refused, dsh prints the `allow-version` command that
 accepts the risk for that exact version. The npm versions of
-[the five plugins we publish](https://github.com/dshworks) are refused too. We
-are testing them on 0.4.0-rc.1 before we widen their ranges.
+[the five plugins we publish](https://github.com/dshworks) were refused too when
+we measured. Since 2026-12-28 npm has versions that 0.4.0-rc.1 installs:
+dsh-crew 0.2.6, dsh-ego-browser 0.1.6, dsh-meter 0.5.7, dsh-solidworks 0.2.3 and
+dsh-watch 0.2.5.
 
 ## What is gone
 

@@ -54,15 +54,18 @@ export default async function PluginPage({ params }: Props) {
             install command, because a reader who copies that command and gets
             a 404 has been failed by this page — and said as "gone", not as a
             quality judgment, since a deleted repo and a repo made private look
-            identical from outside and one of them can come back. The row and
-            its receipt stay: the install path really was verified on the date
-            below, and deleting that history would be the worse record. */}
+            identical from outside and one of them can come back. The row stays:
+            the install path really was verified on the date below, and deleting
+            that history would be the worse record. An npm package outlives its
+            repository, so that command can still work and the copy says so. */}
         {p.status === "broken" && (
           <p className="fine" style={{ maxWidth: "var(--measure)" }}>
             <span className="pill warn">repo gone</span> As of the last sweep,{" "}
-            <code>{p.repo}</code> no longer resolves on GitHub — deleted, or made private. The
-            install command below will fail. Everything else on this page is the record of what
-            was true while it existed;{" "}
+            <code>{p.repo}</code> no longer resolves on GitHub — deleted, or made private.{" "}
+            {p.npm
+              ? "npm may still serve the package, but nobody can read its source repository any more."
+              : "The install command below will fail."}{" "}
+            Everything else on this page is the record of what was true while it existed;{" "}
             <a href="https://github.com/dshworks/awesome-dsh-plugins/blob/main/data/gone.json">
               the check is published
             </a>
@@ -78,8 +81,8 @@ export default async function PluginPage({ params }: Props) {
               <p style={{ marginBottom: "0.35rem" }}>
                 <a href={p.proof.url}>
                   <code>{p.proof.path}</code>
-                </a>{" "}
-                carries <code>{p.proof.key}</code>.
+                </a>
+                {p.proof.key ? (<>{" "}carries <code>{p.proof.key}</code>.</>) : " is a patch layer dsh loads as it stands."}
               </p>
               <p className="fine">
                 That file, on the default branch, is why this is listed. Open it. It is not a
@@ -93,9 +96,11 @@ export default async function PluginPage({ params }: Props) {
                 <span className="pill warn">no receipt</span>
               </p>
               <p className="fine">
-                Nothing in this repo proved an install path when it was last read. The row is kept
-                and marked rather than deleted — an unreadable tree and a dead project look the
-                same from outside.
+                {p.status === "broken"
+                  ? "The file that proved this went with the repository, so there is nothing left to open."
+                  : "Nothing in this repo proved an install path when it was last read."}{" "}
+                The row is kept and marked rather than deleted — an unreadable tree and a dead
+                project look the same from outside.
               </p>
             </>
           )}

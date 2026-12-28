@@ -7,7 +7,7 @@
 
 import { env } from "cloudflare:workers";
 
-export type Proof = { path: string; key: string; url: string };
+export type Proof = { path: string; key: string | null; url: string };
 export type Pulse = { band: "this-fortnight" | "this-quarter" | "this-half" | "cold" | "unknown"; days: number | null };
 
 export type Plugin = {

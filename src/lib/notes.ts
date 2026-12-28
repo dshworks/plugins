@@ -124,8 +124,10 @@ export function markdown(src: string): string {
       continue;
     }
 
+    // Only "1." may open a list inside a paragraph, as in CommonMark. A sentence
+    // that wrapped onto "404. 2,313 of them" became a numbered list otherwise.
     const buf: string[] = [];
-    while (i < lines.length && lines[i].trim() && !/^(#{1,4}\s|```|>\s|\s*[-*]\s|\s*\d+\.\s|\|)/.test(lines[i])) {
+    while (i < lines.length && lines[i].trim() && !/^(#{1,4}\s|```|>\s|\s*[-*]\s|\s*1\.\s|\|)/.test(lines[i])) {
       buf.push(lines[i++]);
     }
     out.push(`<p>${inline(buf.join(" "))}</p>`);
@@ -151,6 +153,7 @@ function inline(src: string): string {
     `<a href="${href}"${/^https?:/.test(href) ? ' rel="noopener"' : ""}>${label}</a>`);
   s = s.replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>");
   s = s.replace(/(^|[\s(])_([^_]+)_(?=[\s.,;:)!?]|$)/g, "$1<i>$2</i>");
+  s = s.replace(/(^|[\s(>])\*([^*\s](?:[^*]*[^*\s])?)\*(?=[\s.,;:)!?<]|$)/g, "$1<i>$2</i>");
   return s.replace(/\uE000(\d+)\uE000/g, (_, n: string) => spans[Number(n)]);
 }
 

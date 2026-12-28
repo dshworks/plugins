@@ -60,10 +60,12 @@ function pulse(pushedAt) {
 // to stay visible as a label, or the reader does not know what to look for.
 function proof(entry) {
   if (!entry.evidence) return null;
+  // A patch layer is its own proof, so its evidence is a bare path with no key.
+  // Until 2026-12-28 those rows came out as "no receipt", a thousand of them.
   const hash = entry.evidence.indexOf("#");
-  if (hash < 1) return null;
-  const path = entry.evidence.slice(0, hash);
-  const key = entry.evidence.slice(hash + 1);
+  const path = hash < 0 ? entry.evidence : entry.evidence.slice(0, hash);
+  const key = hash < 0 ? null : entry.evidence.slice(hash + 1);
+  if (!path) return null;
   return { path, key, url: `https://github.com/${entry.repo}/blob/HEAD/${path}` };
 }
 

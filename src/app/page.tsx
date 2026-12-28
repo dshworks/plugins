@@ -179,7 +179,7 @@ export default async function Home() {
         <h1>Should you install it?</h1>
         <p className="fine" style={{ maxWidth: "var(--measure)" }}>
           {meta.counts.plugins.toLocaleString()} DeepSeek Harness plugins, {proofPct}% carrying a
-          receipt you can open{gone ? `, ${gone} whose repository has since vanished and say so` : ""}.
+          receipt you can open{gone ? `, ${gone.toLocaleString()} whose repository has since vanished and say so` : ""}.
           Every one of them has a page that answers this. Type, or read the one below.
         </p>
       </header>
@@ -209,7 +209,7 @@ export default async function Home() {
                 {p.proof ? (
                   <a href={p.proof.url}>
                     <code>
-                      {p.proof.path}#{p.proof.key}
+                      {p.proof.path}{p.proof.key ? `#${p.proof.key}` : ""}
                     </code>
                   </a>
                 ) : (

@@ -1,6 +1,6 @@
 ---
 title: deepseek-flash now serves V4.1-Flash-1214, and a bare "hello" breaks it
-summary: Since 2026-12-14 every Flash model name on DeepSeek's API runs DeepSeek-V4.1-Flash-1214, at the same price. In our runs it corrupts short replies when a chat holds almost no context. A bare "hello" came back broken 34 times in 60 on 2026-12-14, and it still broke on 2026-12-27. About 200 tokens of system prompt cleared it in every run we made. dsh's own calls carry far more context than that. A plugin or app that sends the model a one-line prompt does not.
+summary: Since 2026-12-14 every Flash model name on DeepSeek's API runs DeepSeek-V4.1-Flash-1214, at the same price. In our runs it corrupts short replies when a chat holds almost no context. A bare "hello" came back broken 34 times in 60 on 2026-12-14, and it still broke on 2026-12-27. A system prompt of 80 tokens or more of real sentences cleared it in every run we made; padding with a repeated word did not. dsh's own calls carry far more context than that. A plugin or app that sends the model a one-line prompt does not.
 ---
 
 DeepSeek [released V4.1-Flash-1214](https://api-docs.deepseek.com/news/news261214/)
@@ -66,8 +66,22 @@ system prompt broke 0 of 20, and so did 1,000 and 16,000. Across every arm with
 that much context, in both modes, 190 runs were clean.
 
 If you call `deepseek-flash` with a short prompt from a plugin, a script or an
-app, give it a system prompt of at least about 200 tokens, as in our clean
-runs. A one-line system prompt is not enough. Every count is in
+app, give it a system prompt of real sentences, 80 tokens or more. A one-line
+system prompt is not enough, and neither is filler.
+
+**Added 2026-12-28.** We looked for the exact point where it stops. For each
+prompt length we asked the API for the odds of " I" right after "Hello! How
+can", with thinking off, three times. The answer is nearly always 0% or 100%.
+
+- An ordinary short system prompt, in English or Chinese, breaks up to about 20
+  prompt tokens. From 25 on, 1 of 288 calls broke.
+- Some text needs more. DeepSeek's own API guide, used as the prompt, still broke
+  at 60 tokens. From 80 tokens on, all 177 calls with normal text were clean.
+- Padding with one repeated word does not work. "note" 200 times, 206 prompt
+  tokens, broke 18 of 20 ordinary replies. 1,000 times broke 0 of 20.
+- With thinking on, the same 200 repeats broke 0 of 20.
+
+Every count is in
 [/_data/notes/flash-1214-bare-hello.json](/_data/notes/flash-1214-bare-hello.json).
 
 ## Others found it first
@@ -85,8 +99,9 @@ This is a known problem of the released weights, not only of the API:
   ties them to the token that starts every chat: replies went wrong only within
   128 tokens of it, and replacing that token brought " I" back to 100%.
 
-That limit fits our runs, where about 200 tokens were enough. We did not repeat
-the tests on the weights. When we read the three Hugging Face threads on
+The hosted API does not show that limit: in our runs of 2026-12-28 it turned
+clean at about 25 tokens of normal text, and one repeated word still broke at
+310. We did not repeat the tests on the weights. When we read the three Hugging Face threads on
 2026-12-26, nobody from DeepSeek had replied in them.
 
 We reported it to DeepSeek on 2026-12-27, with the request and the counts:

@@ -96,6 +96,10 @@ Eight packages that 0.3 ships are not in 0.4.0-rc.1:
   `dsh-tool-registry-ptc` directly
   ([guide](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/upgrade-guide/v0.3.0-rc.4/tool-registry-selector/guide.md)).
 
+**Added 2026-12-28:** the `timer` service is now `std:timer`. A plugin that asks for
+the old name installs and never starts. 215 published plugins do
+([note](/notes/dsh-04-timer-plugins-never-start)).
+
 Check your agent presets first. In the packages we opened, the removed names sat
 in a preset's plugin list in `cordis.patch.yml`, copied from dsh's own preset.
 
